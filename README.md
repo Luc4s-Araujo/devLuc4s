@@ -66,3 +66,15 @@ yarn preview
     - `hooks/` - hooks customizados
     - `lib/` - utilitários
     - `assets/` - imagens e mídias
+ 
+    ## Pré-visualização
+
+    Site em produção: https://devluc4s.vercel.app/
+
+    Desktop (versão para PC):
+
+    ![Desktop preview](src/assets/desktop.png)
+
+    Mobile (versão para celular):
+
+    ![Mobile preview](src/assets/mobile.png)
